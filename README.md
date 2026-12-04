@@ -24,12 +24,12 @@
 *(Требует наличия `pyproject.toml` в корне репозитория)*
 
 ```bash
-pip install git+https://github.com
+pip install git+https://github.com/BadRussianSPb/ai_cascade.git
 ```
 
 Чтобы обновить библиотеку до последней версии:
 ```bash
-pip install --upgrade git+https://github.com
+pip install --upgrade git+https://github.com/BadRussianSPb/ai_cascade.git
 ```
 
 ### Вариант 2. Локальное подключение папки
