@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-cascade"
+version = "0.1.0"
+description = "Каскадный клиент ИИ для распознавания документов"
+requires-python = ">=3.10"
+dependencies = [
+    "openai",
+    "pypdf",
+    "pymupdf",
+    "openpyxl",
+    "xlrd",
+    "python-docx",
+]
